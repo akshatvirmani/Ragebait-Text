@@ -175,9 +175,9 @@
 
                 if (/[a-zA-Z]/.test(char)) {
                     if (charIndex % 2 === 0) {
-                        result += char.toUpperCase();
-                    } else {
                         result += char.toLowerCase();
+                    } else {
+                        result += char.toUpperCase();
                     }
                     charIndex++;
                 } else {
